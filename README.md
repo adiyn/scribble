@@ -14,7 +14,7 @@ A Java desktop drawing application built with JavaFX, featuring digital drawing 
 ## How to Run
 
 ```bash
-git clone [https://github.com/adiyn/scribble.git](https://github.com/adiyn/scribble.git)
+git clone https://github.com/adiyn/scribble
 cd scribble
 
 # run with maven
